@@ -1,0 +1,11 @@
+Python must be >=3.7 and pip version should be corresponding to the python version
+
+
+uvicorn
+pydantic
+sqlalchemy
+psycopg2
+pyJWT
+fastapi
+passlib
+jose

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title> Course Management System </title>
+		<link rel="stylesheet" href="stylesheets/bootstrap.min.css">
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<style>	
+			body {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				height: 100vh;
+				margin: 0;
+				background-color: #f8f9fa;
+			}
+			
+			.panel2 {
+				width: 500px;
+				display: flex;
+				justify-content: space-around;
+				margin:10px;
+			}
+			.panel1 {
+				background-color: #e9ecef;
+				border: 1px solid #ced4da;
+				border-radius: 8px;
+				padding: 20px;
+				box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+				width: 500px;
+				display: flex;
+				justify-content: space-around;
+				margin:10px;
+			}
+			.btn-primary{
+				width: 45%;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="panel2"> <h1> Course Management System Login Page </h1> </div>
+		<div class="panel1">
+			<form id="indexForm"> </form>
+			<button id="login" type="button" class="btn btn-primary" onclick=submitValue(this)> Login </button>
+			<button id="register" type="button" class="btn btn-primary" onclick=submitValue(this)> Register </button>
+		</div>
+
+		<script>
+			function submitValue(ev) {
+				console.log('event id', ev);
+				if (ev.id == 'login') {
+					document.getElementById('indexForm').method="GET"; 
+					document.getElementById('indexForm').action="/login"; 
+					document.getElementById('indexForm').submit();
+				}
+				if (ev.id == 'register') {
+					document.getElementById('indexForm').method="GET"; 
+					document.getElementById('indexForm').action="/register"; 
+					document.getElementById('indexForm').submit();
+				}
+			}
+		</script>
+	</body>
+</html>
